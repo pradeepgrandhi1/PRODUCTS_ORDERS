@@ -1,0 +1,4 @@
+ID,customerName,customerMobile,storeName,netPrice,createdAt,createdBy,modifiedAt,modifiedBy
+29877156-8a1c-4170-90e0-cf11928aa14f,customerName-29877156,e-29877156,storeName-29877156,5086388.68,2015-09-04T00:00:00.000Z,createdBy.hsdd0@example.org,2023-04-11T00:00:00.000Z,modifiedBy.hsdd0@example.org
+29877157-3eaa-494d-864e-c63f146c189d,customerName-29877157,e-29877157,storeName-29877157,67662747.46,2022-03-17T00:00:00.000Z,createdBy.hsdd1@example.net,2016-07-20T00:00:00.000Z,modifiedBy.hsdd1@example.net
+29877158-929f-4a88-904c-c7ec7fea813d,customerName-29877158,e-29877158,storeName-29877158,30209010.84,2020-02-06T00:00:00.000Z,createdBy.hsdd2@example.net,2020-11-27T00:00:00.000Z,modifiedBy.hsdd2@example.org

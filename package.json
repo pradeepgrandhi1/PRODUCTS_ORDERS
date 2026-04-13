@@ -1,0 +1,27 @@
+{
+  "name": "Products_orders",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@cap-js/hana": "^2.7.0",
+    "@sap/cds": "^9",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "cds-plugin-ui5": "^0.13.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-products": "cds watch --open com.products.products/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-orders": "cds watch --open com.demo.orders/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/products",
+    "app/orders"
+  ]
+}
